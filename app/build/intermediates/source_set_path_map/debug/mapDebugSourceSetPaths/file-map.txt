@@ -1,0 +1,10 @@
+cn.urora.app-jetified-th-oppo-3.5.3-0 /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/res
+cn.urora.app-jetified-mt-sdk-15.0.1-urora-1 /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/res
+cn.urora.app-jetified-th-mz-5.0.5-2 /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/res
+cn.urora.app-pngs-3 /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/build/generated/res/pngs/debug
+cn.urora.app-resValues-4 /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/build/generated/res/resValues/debug
+cn.urora.app-packageDebugResources-5 /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+cn.urora.app-packageDebugResources-6 /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+cn.urora.app-debug-7 /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/build/intermediates/merged_res/debug/mergeDebugResources
+cn.urora.app-debug-8 /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/debug/res
+cn.urora.app-main-9 /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/res

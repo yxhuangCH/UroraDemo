@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "cn.urora.app-debug-7:/layout_activity_analysis.xml.flat",
+        "source": "cn.urora.app-main-9:/layout/activity_analysis.xml"
+    },
+    {
+        "merged": "cn.urora.app-debug-7:/raw_coin.mp3.flat",
+        "source": "cn.urora.app-main-9:/raw/coin.mp3"
+    },
+    {
+        "merged": "cn.urora.app-debug-7:/layout_activity_push.xml.flat",
+        "source": "cn.urora.app-main-9:/layout/activity_push.xml"
+    },
+    {
+        "merged": "cn.urora.app-debug-7:/layout_custom_notification_layout.xml.flat",
+        "source": "cn.urora.app-main-9:/layout/custom_notification_layout.xml"
+    },
+    {
+        "merged": "cn.urora.app-debug-7:/drawable_ic_function.xml.flat",
+        "source": "cn.urora.app-main-9:/drawable/ic_function.xml"
+    },
+    {
+        "merged": "cn.urora.app-debug-7:/layout_activity_keepalive.xml.flat",
+        "source": "cn.urora.app-main-9:/layout/activity_keepalive.xml"
+    },
+    {
+        "merged": "cn.urora.app-debug-7:/layout_activity_intent.xml.flat",
+        "source": "cn.urora.app-main-9:/layout/activity_intent.xml"
+    },
+    {
+        "merged": "cn.urora.app-debug-7:/drawable_ic_launcher.png.flat",
+        "source": "cn.urora.app-main-9:/drawable/ic_launcher.png"
+    },
+    {
+        "merged": "cn.urora.app-debug-7:/drawable_mtpush_notification_icon.png.flat",
+        "source": "cn.urora.app-main-9:/drawable/mtpush_notification_icon.png"
+    },
+    {
+        "merged": "cn.urora.app-debug-7:/drawable_ic_back.xml.flat",
+        "source": "cn.urora.app-main-9:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "cn.urora.app-debug-7:/layout_activity_main.xml.flat",
+        "source": "cn.urora.app-main-9:/layout/activity_main.xml"
+    }
+]

@@ -1,0 +1,113 @@
+{
+    "logs": [
+        {
+            "outputFile": "cn.urora.app-mergeDebugResources-5:/values/values.xml",
+            "map": [
+                {
+                    "source": "/Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/res/values/values.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,107,157,213",
+                        "endColumns": "51,49,55,57",
+                        "endOffsets": "102,152,208,266"
+                    },
+                    "to": {
+                        "startLines": "9,10,11,12",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "370,422,472,528",
+                        "endColumns": "51,49,55,57",
+                        "endOffsets": "417,467,523,581"
+                    }
+                },
+                {
+                    "source": "/Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/res/values/values.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,231",
+                        "endColumns": "175,277",
+                        "endOffsets": "226,504"
+                    },
+                    "to": {
+                        "startLines": "14,15",
+                        "startColumns": "4,4",
+                        "startOffsets": "629,805",
+                        "endColumns": "175,277",
+                        "endOffsets": "800,1078"
+                    }
+                },
+                {
+                    "source": "/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/res/values/colors.xml",
+                    "from": {
+                        "startLines": "7,2,3,4,5,6,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "286,55,102,149,196,241,328",
+                        "endColumns": "41,46,46,46,44,44,41",
+                        "endOffsets": "323,97,144,191,236,281,365"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,97,144,191,238,283,328",
+                        "endColumns": "41,46,46,46,44,44,41",
+                        "endOffsets": "92,139,186,233,278,323,365"
+                    }
+                },
+                {
+                    "source": "/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "42",
+                        "endOffsets": "54"
+                    },
+                    "to": {
+                        "startLines": "13",
+                        "startColumns": "4",
+                        "startOffsets": "586",
+                        "endColumns": "42",
+                        "endOffsets": "624"
+                    }
+                },
+                {
+                    "source": "/Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/res/values/values.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "73",
+                        "endOffsets": "124"
+                    },
+                    "to": {
+                        "startLines": "16",
+                        "startColumns": "4",
+                        "startOffsets": "1083",
+                        "endColumns": "73",
+                        "endOffsets": "1152"
+                    }
+                },
+                {
+                    "source": "/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/res/values/themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "17",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "154"
+                    },
+                    "to": {
+                        "startLines": "17",
+                        "startColumns": "4",
+                        "startOffsets": "1157",
+                        "endLines": "21",
+                        "endColumns": "12",
+                        "endOffsets": "1294"
+                    }
+                }
+            ]
+        }
+    ]
+}

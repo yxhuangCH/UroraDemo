@@ -1,0 +1,694 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="hk.com.hsbc.hsbchkmobilebanking.cert"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- 必须，网络权限 -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:7:5-67
+12-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:7:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:8:5-79
+13-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:8:22-76
+14    <!-- 可选，通知震动 -->
+15    <uses-permission android:name="android.permission.VIBRATE" />
+15-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:10:5-66
+15-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:10:22-63
+16
+17    <!-- honor 角标 -->
+18    <uses-permission android:name="com.hihonor.android.launcher.permission.CHANGE_BADGE" />
+18-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:9:5-92
+18-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:9:22-89
+19
+20    <queries>
+20-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:11:5-15:15
+21        <intent>
+21-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:12:9-14:18
+22            <action android:name="com.hihonor.push.action.BIND_PUSH_SERVICE" />
+22-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:13:13-80
+22-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:13:21-77
+23        </intent>
+24
+25        <package android:name="com.meizu.cloud" />
+25-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:13:9-51
+25-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:13:18-48
+26    </queries>
+27
+28    <uses-permission android:name="com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO" />
+28-->[th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:11:5-95
+28-->[th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:11:22-92
+29    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+29-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:7:5-77
+29-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:7:22-74
+30    <uses-permission android:name="com.meizu.flyme.permission.PUSH" />
+30-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:10:5-71
+30-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:10:22-68
+31    <uses-permission android:name="com.coloros.mcs.permission.RECIEVE_MCS_MESSAGE" />
+31-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:10:5-86
+31-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:10:22-83
+32    <uses-permission android:name="com.heytap.mcs.permission.RECIEVE_MCS_MESSAGE" /> <!-- 可选，华为角标功能需要 -->
+32-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:11:5-85
+32-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:11:22-82
+33    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+33-->[mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:12:5-91
+33-->[mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:12:22-88
+34    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+34-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:11:5-76
+34-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:11:22-73
+35
+36    <permission
+36-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:15:5-17:47
+37        android:name="hk.com.hsbc.hsbchkmobilebanking.cert.permission.MIPUSH_RECEIVE"
+37-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:16:9-66
+38        android:protectionLevel="signature" />
+38-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:17:9-44
+39
+40    <uses-permission android:name="hk.com.hsbc.hsbchkmobilebanking.cert.permission.MIPUSH_RECEIVE" /> <!-- 兼容 Flyme5 的权限配置 -->
+40-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:19:5-82
+40-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:19:22-79
+41    <uses-permission android:name="com.meizu.flyme.push.permission.RECEIVE" />
+41-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:15:5-79
+41-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:15:22-76
+42
+43    <permission
+43-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:17:5-19:47
+44        android:name="hk.com.hsbc.hsbchkmobilebanking.cert.push.permission.MESSAGE"
+44-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:18:9-64
+45        android:protectionLevel="signature" />
+45-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:19:9-44
+46
+47    <uses-permission android:name="hk.com.hsbc.hsbchkmobilebanking.cert.push.permission.MESSAGE" /> <!-- 兼容 Flyme3 的权限配置 -->
+47-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:21:5-80
+47-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:21:22-77
+48    <uses-permission android:name="com.meizu.c2dm.permission.RECEIVE" />
+48-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:24:5-73
+48-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:24:22-70
+49
+50    <permission
+50-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:26:5-28:47
+51        android:name="hk.com.hsbc.hsbchkmobilebanking.cert.permission.C2D_MESSAGE"
+51-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:27:9-63
+52        android:protectionLevel="signature" />
+52-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:28:9-44
+53
+54    <uses-permission android:name="hk.com.hsbc.hsbchkmobilebanking.cert.permission.C2D_MESSAGE" />
+54-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:30:5-79
+54-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:30:22-76
+55
+56    <permission
+56-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:16:5-18:47
+57        android:name="hk.com.hsbc.hsbchkmobilebanking.cert.permission.MT_COMPONENT_PERMISSION"
+57-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:17:9-75
+58        android:protectionLevel="signature" />
+58-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:18:9-44
+59
+60    <uses-permission android:name="com.push.permission.UPSTAGESERVICE" />
+60-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:11:5-74
+60-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:11:22-71
+61
+62    <application
+62-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:12:5-106:19
+63        android:name="cn.urora.app.MainApplication"
+63-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:13:9-52
+64        android:allowBackup="false"
+64-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:14:9-36
+65        android:debuggable="true"
+66        android:extractNativeLibs="false"
+67        android:icon="@drawable/ic_launcher"
+67-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:15:9-45
+68        android:label="@string/app_name"
+68-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:16:9-41
+69        android:supportsRtl="true"
+69-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:17:9-35
+70        android:testOnly="true"
+71        android:theme="@style/Theme.MT"
+71-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:18:9-40
+72        android:usesCleartextTraffic="true" > <!-- 如果使用http请求，则需要允许使用http -->
+72-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:19:9-44
+73
+74        <activity
+74-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:22:9-31:20
+75            android:name="cn.urora.app.activity.MainActivity"
+75-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:23:13-62
+76            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|layoutDirection"
+76-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:24:13-107
+77            android:exported="true" >
+77-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:25:13-36
+78            <intent-filter>
+78-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:26:13-30:29
+79                <action android:name="android.intent.action.MAIN" />
+79-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:27:17-69
+79-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:27:25-66
+80
+81                <category android:name="android.intent.category.LAUNCHER" />
+81-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:29:17-77
+81-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:29:27-74
+82            </intent-filter>
+83        </activity>
+84
+85        <!-- &lt;!&ndash; 用于演示保活MTKeepalive的功能 &ndash;&gt; -->
+86        <!-- <activity -->
+87        <!-- android:name="cn.urora.app.activity.KeepaliveActivity" -->
+88        <!-- android:exported="false" -->
+89        <!-- android:windowSoftInputMode="adjustUnspecified|stateHidden" /> -->
+90
+91
+92        <!-- 用于演示MTPush的功能 -->
+93        <activity
+93-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:40:9-43:75
+94            android:name="cn.urora.app.activity.PushActivity"
+94-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:41:13-62
+95            android:exported="false"
+95-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:42:13-37
+96            android:windowSoftInputMode="adjustUnspecified|stateHidden" />
+96-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:43:13-72
+97
+98        <!-- 用于演示MTPush4.0.0版本开始的通知点击跳转 -->
+99        <activity
+99-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:47:9-49:40
+100            android:name="cn.urora.app.component.UserActivity400"
+100-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:48:13-66
+101            android:exported="false" /> <!-- exported不需要为true，sdk内部已做中转 -->
+101-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:49:13-37
+102
+103
+104        <!-- 用于演示deepLink的通知点击跳转 -->
+105        <!-- <activity -->
+106        <!-- android:name="cn.urora.app.component.UserActivity400" -->
+107        <!-- android:exported="false" > -->
+108        <!-- <intent-filter> -->
+109        <!-- <data android:scheme="你的scheme"/> -->
+110        <!-- <data android:host="你的host"/> -->
+111        <!-- <action android:name="android.intent.action.VIEW" /> -->
+112        <!-- <category android:name="android.intent.category.DEFAULT" /> -->
+113        <!-- <category android:name="android.intent.category.BROWSABLE" /> -->
+114        <!-- </intent-filter> -->
+115        <!-- </activity> -->
+116        <!-- exported不需要为true，sdk内部已做中转 -->
+117
+118
+119        <!-- 白名单本地中转验证:MTPush4.2.3版本开始,配置URORA_TRANSFER后,sdk会做本地验证;不配置就不做本地验证。如果开启本地验证，请将要跳转的目标Activity配置在这里;如果有多个目标Activity,请用/分割开。 -->
+120        <!-- <meta-data -->
+121        <!-- android:name="URORA_TRANSFER" -->
+122        <!-- android:value="cn.urora.app.component.UserActivity400" /> -->
+123
+124
+125        <!-- 用于演示自定义消息展示 -->
+126        <activity
+126-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:71:9-73:40
+127            android:name="cn.urora.app.component.CustomMessageActivity"
+127-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:72:13-72
+128            android:exported="false" />
+128-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:73:13-37
+129
+130        <!-- 由于此类具有长连接功能，手机厂商省电优化时可能直接杀死包名带Urora字样的service -->
+131        <!-- 所以需要开发者继承cn.urora.app.component.MTCommonService，提升长连接存活率，已达到提高消息到达率的目的 -->
+132        <service
+133            android:name="cn.urora.app.component.UserService"
+133-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:78:13-62
+134            android:exported="false"
+134-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:79:13-37
+135            android:process=":remote" >
+135-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:80:13-47
+136            <intent-filter>
+136-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:81:13-83:29
+137                <action android:name="cn.urora.intent.USER_SERVICE" />
+137-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:82:17-71
+137-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:82:25-68
+138            </intent-filter>
+139        </service>
+140
+141        <!-- 用于接收Urora业务的回调，包含了长连接状态/通知开关状态/通知消息到达/通知消息点击/通知消息删除/自定义消息/tag操作/alias操作/厂商token回调 -->
+142        <!-- 不需要配置子进程，此回调中在主进程中，方便业务操作 -->
+143        <receiver
+143-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:88:9-94:20
+144            android:name="cn.urora.app.component.UserReceiver"
+144-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:89:13-63
+145            android:exported="false" >
+145-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:90:13-37
+146            <intent-filter>
+146-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:91:13-93:29
+147                <action android:name="cn.urora.intent.USER_RECEIVER" />
+147-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:92:17-72
+147-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:92:25-69
+148            </intent-filter>
+149        </receiver>
+150
+151        <!-- google push need -->
+152        <meta-data
+152-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:97:9-99:69
+153            android:name="com.google.firebase.messaging.default_notification_icon"
+153-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:98:13-83
+154            android:resource="@drawable/mtpush_notification_icon" />
+154-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:99:13-66
+155
+156        <!-- huawei push need -->
+157        <meta-data
+157-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:102:9-104:69
+158            android:name="com.huawei.messaging.default_notification_icon"
+158-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:103:13-74
+159            android:resource="@drawable/mtpush_notification_icon" />
+159-->/Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:104:13-66
+160
+161        <service
+161-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:18:9-24:19
+162            android:name="cn.urora.push.platform.honor.callback.MTHonorCallback"
+162-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:19:13-81
+163            android:exported="false" >
+163-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:20:13-37
+164            <intent-filter>
+164-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:21:13-23:29
+165                <action android:name="com.hihonor.push.action.MESSAGING_EVENT" />
+165-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:22:17-82
+165-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:22:25-79
+166            </intent-filter>
+167        </service>
+168
+169        <meta-data
+169-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:26:9-28:46
+170            android:name="com.hihonor.push.app_id"
+170-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:27:13-51
+171            android:value="" />
+171-->[mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:28:13-43
+172        <meta-data
+172-->[th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:14:9-16:42
+173            android:name="com.hihonor.push.sdk_version"
+173-->[th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:15:13-56
+174            android:value="8.0.12.307" />
+174-->[th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:16:13-39
+175
+176        <receiver
+176-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:17:9-23:20
+177            android:name="com.meizu.cloud.pushsdk.MzPushSystemReceiver"
+177-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:18:13-72
+178            android:exported="false" >
+178-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:19:13-37
+179            <intent-filter>
+179-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:20:13-22:29
+180                <action android:name="com.meizu.flyme.push.intent.PUSH_SYSTEM" />
+180-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:21:17-82
+180-->[th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:21:25-79
+181            </intent-filter>
+182        </receiver>
+183
+184        <service
+184-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:14:9-21:19
+185            android:name="com.heytap.msp.push.service.CompatibleDataMessageCallbackService"
+185-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:15:13-92
+186            android:exported="true"
+186-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:16:13-36
+187            android:permission="com.coloros.mcs.permission.SEND_MCS_MESSAGE" >
+187-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:17:13-77
+188            <intent-filter>
+188-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:18:13-20:29
+189                <action android:name="com.coloros.mcs.action.RECEIVE_MCS_MESSAGE" />
+189-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:19:17-85
+189-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:19:25-82
+190            </intent-filter>
+191        </service>
+192        <service
+192-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:22:9-30:19
+193            android:name="com.heytap.msp.push.service.DataMessageCallbackService"
+193-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:23:13-82
+194            android:exported="true"
+194-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:24:13-36
+195            android:permission="com.heytap.mcs.permission.SEND_PUSH_MESSAGE" >
+195-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:25:13-77
+196            <intent-filter>
+196-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:26:13-29:29
+197                <action android:name="com.heytap.mcs.action.RECEIVE_MCS_MESSAGE" />
+197-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:27:17-84
+197-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:27:25-81
+198                <action android:name="com.heytap.msp.push.RECEIVE_MCS_MESSAGE" />
+198-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:28:17-82
+198-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:28:25-79
+199            </intent-filter>
+200        </service>
+201
+202        <meta-data
+202-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:32:9-34:45
+203            android:name="OPPO_APPID"
+203-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:33:13-38
+204            android:value="" />
+204-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:34:13-42
+205        <meta-data
+205-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:35:9-37:46
+206            android:name="OPPO_APPKEY"
+206-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:36:13-39
+207            android:value="" />
+207-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:37:13-43
+208        <meta-data
+208-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:38:9-40:49
+209            android:name="OPPO_APPSECRET"
+209-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:39:13-42
+210            android:value="" />
+210-->[mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:40:13-46
+211
+212        <service
+212-->[mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:15:9-21:19
+213            android:name="cn.urora.push.platform.huawei.callback.MTHuaweiCallback"
+213-->[mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:16:13-83
+214            android:exported="false" >
+214-->[mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:17:13-37
+215            <intent-filter>
+215-->[mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:18:13-20:29
+216                <action android:name="com.huawei.push.action.MESSAGING_EVENT" />
+216-->[mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:19:17-81
+216-->[mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:19:25-78
+217            </intent-filter>
+218        </service> <!-- 防止自动初始化 -->
+219        <meta-data
+219-->[mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:24:9-26:37
+220            android:name="push_kit_auto_init_enabled"
+220-->[mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:25:13-54
+221            android:value="false" />
+221-->[mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:26:13-34
+222        <meta-data
+222-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:22:9-24:37
+223            android:name="MIPUSH_SDK_VERSION_CODE"
+223-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:23:13-51
+224            android:value="50708" />
+224-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:24:13-34
+225        <meta-data
+225-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:25:9-27:39
+226            android:name="MIPUSH_SDK_VERSION_NAME"
+226-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:26:13-51
+227            android:value="5_7_8-C" /> <!-- 支持VoIP和场景化通过透明页点击跳转 -->
+227-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:27:13-36
+228        <!-- 对于targetSdkVersion变更为S及以上的应用，需要接入MiPushSDK 4.9.1及以上版本(海外版需接入4.8.6及以上版本)，并声明NotificationClickedActivity -->
+229        <activity
+229-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:31:9-41:20
+230            android:name="com.xiaomi.mipush.sdk.NotificationClickedActivity"
+230-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:32:13-77
+231            android:enabled="true"
+231-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:33:13-35
+232            android:excludeFromRecents="true"
+232-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:34:13-46
+233            android:exported="true"
+233-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:35:13-36
+234            android:launchMode="singleInstance"
+234-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:36:13-48
+235            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+235-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:37:13-72
+236            <meta-data
+236-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:38:13-40:46
+237                android:name="supportStyle"
+237-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:39:17-44
+238                android:value="scene|voip" />
+238-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:40:17-43
+239        </activity>
+240
+241        <service
+241-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:43:9-47:46
+242            android:name="com.xiaomi.push.service.XMPushService"
+242-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:44:13-65
+243            android:enabled="true"
+243-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:45:13-35
+244            android:exported="false"
+244-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:46:13-37
+245            android:process=":pushservice" /> <!-- 注：此service必须在3.0.1版本以后（包括3.0.1版本）加入 -->
+245-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:47:13-43
+246        <service
+246-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:50:9-55:46
+247            android:name="com.xiaomi.push.service.XMJobService"
+247-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:51:13-64
+248            android:enabled="true"
+248-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:52:13-35
+249            android:exported="false"
+249-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:53:13-37
+250            android:permission="android.permission.BIND_JOB_SERVICE"
+250-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:54:13-69
+251            android:process=":pushservice" />
+251-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:55:13-43
+252        <service
+252-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:56:9-60:78
+253            android:name="com.xiaomi.mipush.sdk.PushMessageHandler"
+253-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:57:13-68
+254            android:enabled="true"
+254-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:58:13-35
+255            android:exported="true"
+255-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:59:13-36
+256            android:permission="com.xiaomi.xmsf.permission.MIPUSH_RECEIVE" /> <!-- 注：此service必须在2.2.5版本以后（包括2.2.5版本）加入 -->
+256-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:60:13-75
+257        <service
+257-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:63:9-66:40
+258            android:name="com.xiaomi.mipush.sdk.MessageHandleService"
+258-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:64:13-70
+259            android:enabled="true"
+259-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:65:13-35
+260            android:exported="false" /> <!-- CP反馈NetworkStatusReceiver静态注册会被检出自启风险，故移除，仅使用动态注册 -->
+260-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:66:13-37
+261        <!-- <receiver -->
+262        <!-- android:name="com.xiaomi.push.service.receivers.NetworkStatusReceiver" -->
+263        <!-- android:exported="true"> -->
+264        <!-- <intent-filter> -->
+265        <!-- <action android:name="android.net.conn.CONNECTIVITY_CHANGE" /> -->
+266        <!-- <category android:name="android.intent.category.DEFAULT" /> -->
+267        <!-- </intent-filter> -->
+268        <!-- </receiver> -->
+269        <receiver
+269-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:78:9-85:20
+270            android:name="com.xiaomi.push.service.receivers.PingReceiver"
+270-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:79:13-74
+271            android:exported="false"
+271-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:80:13-37
+272            android:process=":pushservice" >
+272-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:81:13-43
+273            <intent-filter>
+273-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:82:13-84:29
+274                <action android:name="com.xiaomi.push.PING_TIMER" />
+274-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:83:17-69
+274-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:83:25-66
+275            </intent-filter>
+276        </receiver>
+277        <receiver
+277-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:86:9-98:20
+278            android:name="cn.urora.push.platform.mi.callback.MTMiCallback"
+278-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:87:13-75
+279            android:exported="true" >
+279-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:88:13-36
+280            <intent-filter>
+280-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:89:13-91:29
+281                <action android:name="com.xiaomi.mipush.RECEIVE_MESSAGE" />
+281-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:90:17-76
+281-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:90:25-73
+282            </intent-filter>
+283            <intent-filter>
+283-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:92:13-94:29
+284                <action android:name="com.xiaomi.mipush.MESSAGE_ARRIVED" />
+284-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:93:17-76
+284-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:93:25-73
+285            </intent-filter>
+286            <intent-filter>
+286-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:95:13-97:29
+287                <action android:name="com.xiaomi.mipush.ERROR" />
+287-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:96:17-66
+287-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:96:25-63
+288            </intent-filter>
+289        </receiver>
+290
+291        <meta-data
+291-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:100:9-102:47
+292            android:name="XIAOMI_APPID"
+292-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:101:13-40
+293            android:value="" />
+293-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:102:13-44
+294        <meta-data
+294-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:103:9-105:48
+295            android:name="XIAOMI_APPKEY"
+295-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:104:13-41
+296            android:value="" />
+296-->[mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:105:13-45
+297
+298        <receiver
+298-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:33:9-48:20
+299            android:name="cn.urora.push.platform.meizu.callback.MTMeizuCallback"
+299-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:34:13-81
+300            android:exported="true"
+300-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:35:13-36
+301            android:permission="com.meizu.cloud.push.permission.MESSAGE" >
+301-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:36:13-73
+302            <intent-filter>
+302-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:37:13-47:29
+303
+304                <!-- 接收 push 消息 -->
+305                <action android:name="com.meizu.flyme.push.intent.MESSAGE" />
+305-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:40:17-78
+305-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:40:25-75
+306                <!-- 接收 register 消息 -->
+307                <action android:name="com.meizu.flyme.push.intent.REGISTER.FEEDBACK" />
+307-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:42:17-88
+307-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:42:25-85
+308                <!-- 接收 unregister 消息 -->
+309                <action android:name="com.meizu.flyme.push.intent.UNREGISTER.FEEDBACK" />
+309-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:44:17-90
+309-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:44:25-87
+310                <!-- category -->
+311                <category android:name="hk.com.hsbc.hsbchkmobilebanking.cert" />
+311-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:46:17-61
+311-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:46:27-58
+312            </intent-filter>
+313        </receiver>
+314
+315        <meta-data
+315-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:50:9-52:46
+316            android:name="MEIZU_APPID"
+316-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:51:13-39
+317            android:value="" />
+317-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:52:13-43
+318        <meta-data
+318-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:53:9-55:47
+319            android:name="MEIZU_APPKEY"
+319-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:54:13-40
+320            android:value="" />
+320-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:55:13-44
+321        <meta-data
+321-->[th-oppo-3.5.3.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/AndroidManifest.xml:12:9-14:36
+322            android:name="sdkVersion"
+322-->[th-oppo-3.5.3.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/AndroidManifest.xml:13:13-38
+323            android:value="3503" />
+323-->[th-oppo-3.5.3.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/AndroidManifest.xml:14:13-33
+324
+325        <activity
+325-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:21:9-34:20
+326            android:name="cn.urora.common.component.MTCommonActivity"
+326-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:22:13-70
+327            android:excludeFromRecents="true"
+327-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:23:13-46
+328            android:exported="false"
+328-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:24:13-37
+329            android:launchMode="singleTask"
+329-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:25:13-44
+330            android:taskAffinity=""
+330-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:26:13-36
+331            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+331-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:27:13-72
+332            <intent-filter>
+332-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:28:13-33:29
+333                <action android:name="cn.urora.common.component.MTCommonActivity" />
+333-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:29:17-85
+333-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:29:25-82
+334
+335                <category android:name="android.intent.category.DEFAULT" />
+335-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:31:17-76
+335-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:31:27-73
+336                <category android:name="hk.com.hsbc.hsbchkmobilebanking.cert" />
+336-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:46:17-61
+336-->[mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:46:27-58
+337            </intent-filter>
+338        </activity>
+339
+340        <provider
+340-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:36:9-41:93
+341            android:name="cn.urora.common.component.MTCommonProvider"
+341-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:37:13-70
+342            android:authorities="hk.com.hsbc.hsbchkmobilebanking.cert.MTCommonProvider"
+342-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:38:13-68
+343            android:exported="false"
+343-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:39:13-37
+344            android:readPermission="hk.com.hsbc.hsbchkmobilebanking.cert.permission.MT_COMPONENT_PERMISSION"
+344-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:40:13-89
+345            android:writePermission="hk.com.hsbc.hsbchkmobilebanking.cert.permission.MT_COMPONENT_PERMISSION" />
+345-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:41:13-90
+346
+347        <meta-data
+347-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:43:9-45:47
+348            android:name="URORA_APPKEY"
+348-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:44:13-40
+349            android:value="bca10b20920943a0bbc9e0f5" />
+349-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:45:13-44
+350        <meta-data
+350-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:46:9-48:48
+351            android:name="URORA_CHANNEL"
+351-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:47:13-41
+352            android:value="developer" />
+352-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:48:13-45
+353        <meta-data
+353-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:49:9-51:48
+354            android:name="URORA_PROCESS"
+354-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:50:13-41
+355            android:value=":remote" />
+355-->[mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:51:13-45
+356
+357        <service
+357-->[mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:12:9-18:19
+358            android:name="cn.urora.push.platform.google.callback.MTGoogleCallback"
+358-->[mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:13:13-83
+359            android:exported="false" >
+359-->[mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:14:13-37
+360            <intent-filter>
+360-->[mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:15:13-17:29
+361                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+361-->[mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:16:17-78
+361-->[mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:16:25-75
+362            </intent-filter>
+363        </service> <!-- 防止自动初始化 -->
+364        <meta-data
+364-->[mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:21:9-23:37
+365            android:name="firebase_messaging_auto_init_enabled"
+365-->[mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:22:13-64
+366            android:value="false" />
+366-->[mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:23:13-34
+367
+368        <receiver
+368-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:14:9-22:20
+369            android:name="cn.urora.push.platform.vivo.callback.MTVivoCallback"
+369-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:15:13-79
+370            android:exported="false" >
+370-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:16:13-37
+371            <intent-filter>
+371-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:17:13-21:29
+372
+373                <!-- 接收push消息 -->
+374                <action android:name="com.vivo.pushclient.action.RECEIVE" />
+374-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:20:17-77
+374-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:20:25-74
+375            </intent-filter>
+376        </receiver>
+377
+378        <service
+378-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:24:9-27:71
+379            android:name="com.vivo.push.sdk.service.CommandClientService"
+379-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:25:13-74
+380            android:exported="true"
+380-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:26:13-36
+381            android:permission="com.push.permission.UPSTAGESERVICE" /> <!-- 该字段大于等于480，则表示支持点击消息直接打开应用activity，优化启动慢问题。 -->
+381-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:27:13-68
+382        <meta-data
+382-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:30:9-32:35
+383            android:name="sdk_version_vivo"
+383-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:31:13-44
+384            android:value="510" />
+384-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:32:13-32
+385        <meta-data
+385-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:33:9-35:295
+386            android:name="local_iv"
+386-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:34:13-36
+387            android:value="MzMsMzQsMzUsMzYsMzcsMzgsMzksNDAsNDEsMzIsMzgsMzcsMzYsMzUsMzQsMzMsI0AzNCwzMiwzMywzNywzMywzNCwzMiwzMywzMywzMywzNCw0MSwzNSwzNSwzMiwzMiwjQDMzLDM0LDM1LDM2LDM3LDM4LDM5LDQwLDQxLDMyLDM4LDM3LDMzLDM1LDM0LDMzLCNAMzQsMzIsMzMsMzcsMzMsMzQsMzIsMzMsMzMsMzMsMzQsNDEsMzUsMzIsMzIsMzI" />
+387-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:35:13-292
+388        <meta-data
+388-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:36:9-38:45
+389            android:name="com.vivo.push.app_id"
+389-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:37:13-48
+390            android:value="" />
+390-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:38:13-42
+391        <meta-data
+391-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:39:9-41:46
+392            android:name="com.vivo.push.api_key"
+392-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:40:13-49
+393            android:value="" />
+393-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:41:13-43
+394        <meta-data
+394-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:42:9-44:33
+395            android:name="com.vivo.push.support_monitor"
+395-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:43:13-57
+396            android:value="1" />
+396-->[mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:44:13-30
+397    </application>
+398
+399</manifest>

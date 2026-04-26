@@ -1,0 +1,753 @@
+-- Merging decision tree log ---
+service#cn.urora.app.component.UserService
+INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:77:9-84:19
+	android:process
+		INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:80:13-47
+	android:exported
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:79:13-37
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:78:13-62
+manifest
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:2:1-108:12
+INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:2:1-108:12
+INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:2:1-108:12
+INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:2:1-108:12
+MERGED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:2:1-31:12
+MERGED from [th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:2:1-19:12
+MERGED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:2:1-26:12
+MERGED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:2:1-43:12
+MERGED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:2:1-29:12
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:2:1-108:12
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:2:1-58:12
+MERGED from [th-oppo-3.5.3.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/AndroidManifest.xml:2:1-17:12
+MERGED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:2:1-54:12
+MERGED from [mt-sdk-sound-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a73a81d2b47996f4e817a11c66dae401/transformed/jetified-mt-sdk-sound-15.0.1/AndroidManifest.xml:2:1-13:12
+MERGED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:2:1-26:12
+MERGED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:2:1-47:12
+	package
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:4:5-27
+		INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:7:5-67
+MERGED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:8:5-67
+MERGED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:8:5-67
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:10:5-67
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:10:5-67
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:10:5-67
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:10:5-67
+MERGED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:12:5-67
+MERGED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:12:5-67
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:7:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:8:5-79
+MERGED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:9:5-79
+MERGED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:9:5-79
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:12:5-79
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:12:5-79
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:11:5-79
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:11:5-79
+MERGED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:13:5-79
+MERGED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:13:5-79
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:8:22-76
+uses-permission#android.permission.VIBRATE
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:10:5-66
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:9:5-66
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:9:5-66
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:10:22-63
+application
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:12:5-106:19
+INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:12:5-106:19
+MERGED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:17:5-29:19
+MERGED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:17:5-29:19
+MERGED from [th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:13:5-17:19
+MERGED from [th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:13:5-17:19
+MERGED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:16:5-24:19
+MERGED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:16:5-24:19
+MERGED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:13:5-41:19
+MERGED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:13:5-41:19
+MERGED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:14:5-27:19
+MERGED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:14:5-27:19
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:21:5-106:19
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:21:5-106:19
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:32:5-56:19
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:32:5-56:19
+MERGED from [th-oppo-3.5.3.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/AndroidManifest.xml:11:5-15:19
+MERGED from [th-oppo-3.5.3.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/AndroidManifest.xml:11:5-15:19
+MERGED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:20:5-52:19
+MERGED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:20:5-52:19
+MERGED from [mt-sdk-sound-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a73a81d2b47996f4e817a11c66dae401/transformed/jetified-mt-sdk-sound-15.0.1/AndroidManifest.xml:10:5-11:19
+MERGED from [mt-sdk-sound-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a73a81d2b47996f4e817a11c66dae401/transformed/jetified-mt-sdk-sound-15.0.1/AndroidManifest.xml:10:5-11:19
+MERGED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:11:5-24:19
+MERGED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:11:5-24:19
+MERGED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:13:5-45:19
+MERGED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:13:5-45:19
+	android:extractNativeLibs
+		INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml
+	android:supportsRtl
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:17:9-35
+	android:label
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:16:9-41
+	tools:targetApi
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:20:9-28
+	android:icon
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:15:9-45
+	android:allowBackup
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:14:9-36
+	android:theme
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:18:9-40
+	android:usesCleartextTraffic
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:19:9-44
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:13:9-52
+activity#cn.urora.app.activity.MainActivity
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:22:9-31:20
+	android:exported
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:25:13-36
+	android:configChanges
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:24:13-107
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:23:13-62
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:26:13-30:29
+action#android.intent.action.MAIN
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:27:17-69
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:27:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:29:17-77
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:29:27-74
+activity#cn.urora.app.activity.PushActivity
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:40:9-43:75
+	android:windowSoftInputMode
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:43:13-72
+	android:exported
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:42:13-37
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:41:13-62
+activity#cn.urora.app.component.UserActivity400
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:47:9-49:40
+	android:exported
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:49:13-37
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:48:13-66
+activity#cn.urora.app.component.CustomMessageActivity
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:71:9-73:40
+	android:exported
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:73:13-37
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:72:13-72
+receiver#cn.urora.app.component.UserReceiver
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:88:9-94:20
+	android:exported
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:90:13-37
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:89:13-63
+intent-filter#action:name:cn.urora.intent.USER_RECEIVER
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:91:13-93:29
+action#cn.urora.intent.USER_RECEIVER
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:92:17-72
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:92:25-69
+meta-data#com.google.firebase.messaging.default_notification_icon
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:97:9-99:69
+	android:resource
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:99:13-66
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:98:13-83
+meta-data#com.huawei.messaging.default_notification_icon
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:102:9-104:69
+	android:resource
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:104:13-66
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:103:13-74
+intent-filter#action:name:cn.urora.intent.USER_SERVICE
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:81:13-83:29
+action#cn.urora.intent.USER_SERVICE
+ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:82:17-71
+	android:name
+		ADDED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml:82:25-68
+uses-sdk
+INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml
+INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml
+MERGED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:7:5-9:41
+MERGED from [th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:7:5-9:41
+MERGED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:5:5-44
+MERGED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:5:5-44
+MERGED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:6:5-8:41
+MERGED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:6:5-8:41
+MERGED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:6:5-9:544
+MERGED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:6:5-9:544
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [th-oppo-3.5.3.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/AndroidManifest.xml:7:5-9:41
+MERGED from [th-oppo-3.5.3.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/AndroidManifest.xml:7:5-9:41
+MERGED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:7:5-9:41
+MERGED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:7:5-9:41
+MERGED from [mt-sdk-sound-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a73a81d2b47996f4e817a11c66dae401/transformed/jetified-mt-sdk-sound-15.0.1/AndroidManifest.xml:6:5-8:41
+MERGED from [mt-sdk-sound-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a73a81d2b47996f4e817a11c66dae401/transformed/jetified-mt-sdk-sound-15.0.1/AndroidManifest.xml:6:5-8:41
+MERGED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:6:5-9:1313
+MERGED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:6:5-9:1313
+MERGED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:6:5-9:49
+MERGED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:6:5-9:49
+	tools:overrideLibrary
+		ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:9:9-541
+	android:targetSdkVersion
+		INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/yxhuang/Downloads/sdk-Android-15.0.1/example/app/src/main/AndroidManifest.xml
+uses-permission#com.hihonor.android.launcher.permission.CHANGE_BADGE
+ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:9:5-92
+	android:name
+		ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:9:22-89
+queries
+ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:11:5-15:15
+MERGED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:12:5-14:15
+MERGED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:12:5-14:15
+intent#action:name:com.hihonor.push.action.BIND_PUSH_SERVICE
+ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:12:9-14:18
+action#com.hihonor.push.action.BIND_PUSH_SERVICE
+ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:13:13-80
+	android:name
+		ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:13:21-77
+service#cn.urora.push.platform.honor.callback.MTHonorCallback
+ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:18:9-24:19
+	android:exported
+		ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:20:13-37
+	android:name
+		ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:19:13-81
+intent-filter#action:name:com.hihonor.push.action.MESSAGING_EVENT
+ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:21:13-23:29
+action#com.hihonor.push.action.MESSAGING_EVENT
+ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:22:25-79
+meta-data#com.hihonor.push.app_id
+ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:26:9-28:46
+	android:value
+		ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:28:13-43
+	android:name
+		ADDED from [mt-sdk-honor-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/1595e70d094ee25ce53d61547336ad67/transformed/jetified-mt-sdk-honor-15.0.1/AndroidManifest.xml:27:13-51
+uses-permission#com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO
+ADDED from [th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:11:5-95
+	android:name
+		ADDED from [th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:11:22-92
+meta-data#com.hihonor.push.sdk_version
+ADDED from [th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:14:9-16:42
+	android:value
+		ADDED from [th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:16:13-39
+	android:name
+		ADDED from [th-honor-8.0.12.307.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/47e5203df4a45399601a790805d9752e/transformed/jetified-th-honor-8.0.12.307/AndroidManifest.xml:15:13-56
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:7:5-77
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:13:5-77
+MERGED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:13:5-77
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:9:5-77
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:9:5-77
+MERGED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:14:5-77
+MERGED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:14:5-77
+	android:name
+		ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:7:22-74
+uses-permission#com.meizu.flyme.permission.PUSH
+ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:10:5-71
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:12:5-71
+MERGED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:12:5-71
+	android:name
+		ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:10:22-68
+package#com.meizu.cloud
+ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:13:9-51
+	android:name
+		ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:13:18-48
+receiver#com.meizu.cloud.pushsdk.MzPushSystemReceiver
+ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:17:9-23:20
+	android:exported
+		ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:19:13-37
+	android:name
+		ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:18:13-72
+intent-filter#action:name:com.meizu.flyme.push.intent.PUSH_SYSTEM
+ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:20:13-22:29
+action#com.meizu.flyme.push.intent.PUSH_SYSTEM
+ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:21:17-82
+	android:name
+		ADDED from [th-mz-5.0.5.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/d83c05b305b19bfdec36dcca29dc782a/transformed/jetified-th-mz-5.0.5/AndroidManifest.xml:21:25-79
+uses-permission#com.coloros.mcs.permission.RECIEVE_MCS_MESSAGE
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:10:5-86
+	android:name
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:10:22-83
+uses-permission#com.heytap.mcs.permission.RECIEVE_MCS_MESSAGE
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:11:5-85
+	android:name
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:11:22-82
+service#com.heytap.msp.push.service.CompatibleDataMessageCallbackService
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:14:9-21:19
+	android:exported
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:16:13-36
+	android:permission
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:17:13-77
+	android:name
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:15:13-92
+intent-filter#action:name:com.coloros.mcs.action.RECEIVE_MCS_MESSAGE
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:18:13-20:29
+action#com.coloros.mcs.action.RECEIVE_MCS_MESSAGE
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:19:17-85
+	android:name
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:19:25-82
+service#com.heytap.msp.push.service.DataMessageCallbackService
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:22:9-30:19
+	android:exported
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:24:13-36
+	android:permission
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:25:13-77
+	android:name
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:23:13-82
+intent-filter#action:name:com.heytap.mcs.action.RECEIVE_MCS_MESSAGE+action:name:com.heytap.msp.push.RECEIVE_MCS_MESSAGE
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:26:13-29:29
+action#com.heytap.mcs.action.RECEIVE_MCS_MESSAGE
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:27:17-84
+	android:name
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:27:25-81
+action#com.heytap.msp.push.RECEIVE_MCS_MESSAGE
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:28:17-82
+	android:name
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:28:25-79
+meta-data#OPPO_APPID
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:32:9-34:45
+	android:value
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:34:13-42
+	android:name
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:33:13-38
+meta-data#OPPO_APPKEY
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:35:9-37:46
+	android:value
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:37:13-43
+	android:name
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:36:13-39
+meta-data#OPPO_APPSECRET
+ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:38:9-40:49
+	android:value
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:40:13-46
+	android:name
+		ADDED from [mt-sdk-oppo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/8b151841bffa8bbdc2b2f723454b0d4b/transformed/jetified-mt-sdk-oppo-15.0.1/AndroidManifest.xml:39:13-42
+uses-permission#com.huawei.android.launcher.permission.CHANGE_BADGE
+ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:12:5-91
+	android:name
+		ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:12:22-88
+service#cn.urora.push.platform.huawei.callback.MTHuaweiCallback
+ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:15:9-21:19
+	android:exported
+		ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:17:13-37
+	android:name
+		ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:16:13-83
+intent-filter#action:name:com.huawei.push.action.MESSAGING_EVENT
+ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:18:13-20:29
+action#com.huawei.push.action.MESSAGING_EVENT
+ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:19:17-81
+	android:name
+		ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:19:25-78
+meta-data#push_kit_auto_init_enabled
+ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:24:9-26:37
+	android:value
+		ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:26:13-34
+	android:name
+		ADDED from [mt-sdk-huawei-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/e0e686437d96f50f111a5ff2cd81fcf7/transformed/jetified-mt-sdk-huawei-15.0.1/AndroidManifest.xml:25:13-54
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:11:5-76
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:11:22-73
+permission#${applicationId}.permission.MIPUSH_RECEIVE
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:15:5-17:47
+	android:protectionLevel
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:17:9-44
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:16:9-66
+permission#hk.com.hsbc.hsbchkmobilebanking.cert.permission.MIPUSH_RECEIVE
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:15:5-17:47
+	android:protectionLevel
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:17:9-44
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:16:9-66
+uses-permission#${applicationId}.permission.MIPUSH_RECEIVE
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:19:5-82
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:19:22-79
+uses-permission#hk.com.hsbc.hsbchkmobilebanking.cert.permission.MIPUSH_RECEIVE
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:19:5-82
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:19:22-79
+meta-data#MIPUSH_SDK_VERSION_CODE
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:22:9-24:37
+	android:value
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:24:13-34
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:23:13-51
+meta-data#MIPUSH_SDK_VERSION_NAME
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:25:9-27:39
+	android:value
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:27:13-36
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:26:13-51
+activity#com.xiaomi.mipush.sdk.NotificationClickedActivity
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:31:9-41:20
+	android:enabled
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:33:13-35
+	android:excludeFromRecents
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:34:13-46
+	android:launchMode
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:36:13-48
+	android:exported
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:35:13-36
+	android:theme
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:37:13-72
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:32:13-77
+meta-data#supportStyle
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:38:13-40:46
+	android:value
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:40:17-43
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:39:17-44
+service#com.xiaomi.push.service.XMPushService
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:43:9-47:46
+	android:process
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:47:13-43
+	android:enabled
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:45:13-35
+	android:exported
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:46:13-37
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:44:13-65
+service#com.xiaomi.push.service.XMJobService
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:50:9-55:46
+	android:process
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:55:13-43
+	android:enabled
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:52:13-35
+	android:exported
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:53:13-37
+	android:permission
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:54:13-69
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:51:13-64
+service#com.xiaomi.mipush.sdk.PushMessageHandler
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:56:9-60:78
+	android:enabled
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:58:13-35
+	android:exported
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:59:13-36
+	android:permission
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:60:13-75
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:57:13-68
+service#com.xiaomi.mipush.sdk.MessageHandleService
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:63:9-66:40
+	android:enabled
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:65:13-35
+	android:exported
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:66:13-37
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:64:13-70
+receiver#com.xiaomi.push.service.receivers.PingReceiver
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:78:9-85:20
+	android:process
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:81:13-43
+	android:exported
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:80:13-37
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:79:13-74
+intent-filter#action:name:com.xiaomi.push.PING_TIMER
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:82:13-84:29
+action#com.xiaomi.push.PING_TIMER
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:83:17-69
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:83:25-66
+receiver#cn.urora.push.platform.mi.callback.MTMiCallback
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:86:9-98:20
+	android:exported
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:88:13-36
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:87:13-75
+intent-filter#action:name:com.xiaomi.mipush.RECEIVE_MESSAGE
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:89:13-91:29
+action#com.xiaomi.mipush.RECEIVE_MESSAGE
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:90:17-76
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:90:25-73
+intent-filter#action:name:com.xiaomi.mipush.MESSAGE_ARRIVED
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:92:13-94:29
+action#com.xiaomi.mipush.MESSAGE_ARRIVED
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:93:17-76
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:93:25-73
+intent-filter#action:name:com.xiaomi.mipush.ERROR
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:95:13-97:29
+action#com.xiaomi.mipush.ERROR
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:96:17-66
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:96:25-63
+meta-data#XIAOMI_APPID
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:100:9-102:47
+	android:value
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:101:13-40
+meta-data#XIAOMI_APPKEY
+ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:103:9-105:48
+	android:value
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:105:13-45
+	android:name
+		ADDED from [mt-sdk-mi-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/c9bc83b26a2aa206bdb69133e20ae1f8/transformed/jetified-mt-sdk-mi-15.0.1/AndroidManifest.xml:104:13-41
+uses-permission#com.meizu.flyme.push.permission.RECEIVE
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:15:5-79
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:15:22-76
+permission#${applicationId}.push.permission.MESSAGE
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:17:5-19:47
+	android:protectionLevel
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:19:9-44
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:18:9-64
+permission#hk.com.hsbc.hsbchkmobilebanking.cert.push.permission.MESSAGE
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:17:5-19:47
+	android:protectionLevel
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:19:9-44
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:18:9-64
+uses-permission#${applicationId}.push.permission.MESSAGE
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:21:5-80
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:21:22-77
+uses-permission#hk.com.hsbc.hsbchkmobilebanking.cert.push.permission.MESSAGE
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:21:5-80
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:21:22-77
+uses-permission#com.meizu.c2dm.permission.RECEIVE
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:24:5-73
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:24:22-70
+permission#${applicationId}.permission.C2D_MESSAGE
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:26:5-28:47
+	android:protectionLevel
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:28:9-44
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:27:9-63
+permission#hk.com.hsbc.hsbchkmobilebanking.cert.permission.C2D_MESSAGE
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:26:5-28:47
+	android:protectionLevel
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:28:9-44
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:27:9-63
+uses-permission#${applicationId}.permission.C2D_MESSAGE
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:30:5-79
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:30:22-76
+uses-permission#hk.com.hsbc.hsbchkmobilebanking.cert.permission.C2D_MESSAGE
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:30:5-79
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:30:22-76
+receiver#cn.urora.push.platform.meizu.callback.MTMeizuCallback
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:33:9-48:20
+	android:exported
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:35:13-36
+	android:permission
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:36:13-73
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:34:13-81
+intent-filter#action:name:com.meizu.flyme.push.intent.MESSAGE+action:name:com.meizu.flyme.push.intent.REGISTER.FEEDBACK+action:name:com.meizu.flyme.push.intent.UNREGISTER.FEEDBACK+category:name:${applicationId}
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:37:13-47:29
+intent-filter#action:name:com.meizu.flyme.push.intent.MESSAGE+action:name:com.meizu.flyme.push.intent.REGISTER.FEEDBACK+action:name:com.meizu.flyme.push.intent.UNREGISTER.FEEDBACK+category:name:hk.com.hsbc.hsbchkmobilebanking.cert
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:37:13-47:29
+action#com.meizu.flyme.push.intent.MESSAGE
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:40:17-78
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:40:25-75
+action#com.meizu.flyme.push.intent.REGISTER.FEEDBACK
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:42:17-88
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:42:25-85
+action#com.meizu.flyme.push.intent.UNREGISTER.FEEDBACK
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:44:17-90
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:44:25-87
+category#${applicationId}
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:46:17-61
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:46:27-58
+category#hk.com.hsbc.hsbchkmobilebanking.cert
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:46:17-61
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:46:27-58
+meta-data#MEIZU_APPID
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:50:9-52:46
+	android:value
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:52:13-43
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:51:13-39
+meta-data#MEIZU_APPKEY
+ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:53:9-55:47
+	android:value
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [mt-sdk-mz-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/501dd83a9af88f1aa335e60e91c431cf/transformed/jetified-mt-sdk-mz-15.0.1/AndroidManifest.xml:54:13-40
+meta-data#sdkVersion
+ADDED from [th-oppo-3.5.3.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/AndroidManifest.xml:12:9-14:36
+	android:value
+		ADDED from [th-oppo-3.5.3.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/AndroidManifest.xml:14:13-33
+	android:name
+		ADDED from [th-oppo-3.5.3.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/a30b772692e01b7378cefed495b35d9f/transformed/jetified-th-oppo-3.5.3/AndroidManifest.xml:13:13-38
+permission#${applicationId}.permission.MT_COMPONENT_PERMISSION
+ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:16:5-18:47
+	android:protectionLevel
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:18:9-44
+	android:name
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:17:9-75
+permission#hk.com.hsbc.hsbchkmobilebanking.cert.permission.MT_COMPONENT_PERMISSION
+ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:16:5-18:47
+	android:protectionLevel
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:18:9-44
+	android:name
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:17:9-75
+activity#cn.urora.common.component.MTCommonActivity
+ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:21:9-34:20
+	android:excludeFromRecents
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:23:13-46
+	android:launchMode
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:25:13-44
+	android:exported
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:24:13-37
+	android:theme
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:27:13-72
+	android:taskAffinity
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:26:13-36
+	android:name
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:22:13-70
+intent-filter#action:name:cn.urora.common.component.MTCommonActivity+category:name:${applicationId}+category:name:android.intent.category.DEFAULT
+ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:28:13-33:29
+intent-filter#action:name:cn.urora.common.component.MTCommonActivity+category:name:android.intent.category.DEFAULT+category:name:hk.com.hsbc.hsbchkmobilebanking.cert
+ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:28:13-33:29
+action#cn.urora.common.component.MTCommonActivity
+ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:29:17-85
+	android:name
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:29:25-82
+category#android.intent.category.DEFAULT
+ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:31:17-76
+	android:name
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:31:27-73
+provider#cn.urora.common.component.MTCommonProvider
+ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:36:9-41:93
+	android:readPermission
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:40:13-89
+	android:authorities
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:38:13-68
+	android:exported
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:39:13-37
+	android:writePermission
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:41:13-90
+	android:name
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:37:13-70
+meta-data#URORA_APPKEY
+ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:43:9-45:47
+	android:value
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:45:13-44
+	android:name
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:44:13-40
+meta-data#URORA_CHANNEL
+ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:46:9-48:48
+	android:value
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:48:13-45
+	android:name
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:47:13-41
+meta-data#URORA_PROCESS
+ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:49:9-51:48
+	android:value
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:51:13-45
+	android:name
+		ADDED from [mt-sdk-15.0.1-urora.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/ca6163d43dba59cc965d71ae411fb9e5/transformed/jetified-mt-sdk-15.0.1-urora/AndroidManifest.xml:50:13-41
+service#cn.urora.push.platform.google.callback.MTGoogleCallback
+ADDED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:12:9-18:19
+	android:exported
+		ADDED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:14:13-37
+	android:name
+		ADDED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:13:13-83
+intent-filter#action:name:com.google.firebase.MESSAGING_EVENT
+ADDED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:15:13-17:29
+action#com.google.firebase.MESSAGING_EVENT
+ADDED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:16:17-78
+	android:name
+		ADDED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:16:25-75
+meta-data#firebase_messaging_auto_init_enabled
+ADDED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:21:9-23:37
+	android:value
+		ADDED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:23:13-34
+	android:name
+		ADDED from [mt-sdk-google-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/9d6619ab4368f1d1c03ab10f7935a30f/transformed/jetified-mt-sdk-google-15.0.1/AndroidManifest.xml:22:13-64
+uses-permission#com.push.permission.UPSTAGESERVICE
+ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:11:5-74
+	android:name
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:11:22-71
+receiver#cn.urora.push.platform.vivo.callback.MTVivoCallback
+ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:14:9-22:20
+	android:exported
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:16:13-37
+	android:name
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:15:13-79
+intent-filter#action:name:com.vivo.pushclient.action.RECEIVE
+ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:17:13-21:29
+action#com.vivo.pushclient.action.RECEIVE
+ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:20:17-77
+	android:name
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:20:25-74
+service#com.vivo.push.sdk.service.CommandClientService
+ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:24:9-27:71
+	android:exported
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:26:13-36
+	android:permission
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:27:13-68
+	android:name
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:25:13-74
+meta-data#sdk_version_vivo
+ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:30:9-32:35
+	android:value
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:32:13-32
+	android:name
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:31:13-44
+meta-data#local_iv
+ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:33:9-35:295
+	android:value
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:35:13-292
+	android:name
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:34:13-36
+meta-data#com.vivo.push.app_id
+ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:36:9-38:45
+	android:value
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:38:13-42
+	android:name
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:37:13-48
+meta-data#com.vivo.push.api_key
+ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:39:9-41:46
+	android:value
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:41:13-43
+	android:name
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:40:13-49
+meta-data#com.vivo.push.support_monitor
+ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:42:9-44:33
+	android:value
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:44:13-30
+	android:name
+		ADDED from [mt-sdk-vivo-15.0.1.aar] /Users/yxhuang/.gradle/caches/8.11.1/transforms/f631f35f8680af368e45de6eb61fe751/transformed/jetified-mt-sdk-vivo-15.0.1/AndroidManifest.xml:43:13-57
